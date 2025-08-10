@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ppGF-mini"
 version = "0.1.0"
-description = "Minimal phonon-GF ¦Ê(T,P) calculator for Earth interior"
+description = "Minimal phonon-GF ï¿½ï¿½(T,P) calculator for Earth interior"
 readme = "README.md"
-authors = [{name="Your Name", email="you@example.com"}]
+authors = [{name="cooperhuang1", email="huangjunxin17@gmail.com"}]
 license = {text="MIT"}
 dependencies = ["numpy", "scipy", "h5py", "tqdm"]
 requires-python = ">=3.9"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_NAME/ppGF-mini"
+Homepage = "https://github.com/cooperhuang1/ppGF-mini"
